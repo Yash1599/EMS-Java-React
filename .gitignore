@@ -1,0 +1,12 @@
+# React
+node_modules/
+build/
+.env
+
+# Spring Boot
+target/
+.mvn/
+.idea/
+*.iml
+.classpath
+.project
